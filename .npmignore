@@ -1,0 +1,9 @@
+src
+tests
+tsconfig.json
+.npmignore
+.eslintrc*
+eslint.config.*
+vitest.config.*
+*.log
+node_modules
